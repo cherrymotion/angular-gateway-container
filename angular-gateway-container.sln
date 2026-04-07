@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "coherent-poc", "coherent-poc", "{DB34D56E-C0BF-5435-EFC8-F01B9156042A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "gateway", "gateway", "{EC36B136-57FC-71B3-469B-6482D4BA6CBC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoherentGateway", "coherent-poc\gateway\CoherentGateway.csproj", "{D5207F2B-A421-72A7-7A59-E4FF16D94DEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5207F2B-A421-72A7-7A59-E4FF16D94DEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5207F2B-A421-72A7-7A59-E4FF16D94DEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5207F2B-A421-72A7-7A59-E4FF16D94DEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5207F2B-A421-72A7-7A59-E4FF16D94DEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EC36B136-57FC-71B3-469B-6482D4BA6CBC} = {DB34D56E-C0BF-5435-EFC8-F01B9156042A}
+		{D5207F2B-A421-72A7-7A59-E4FF16D94DEB} = {EC36B136-57FC-71B3-469B-6482D4BA6CBC}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9BBB689E-CDF7-4F71-B145-01E42D864CEF}
+	EndGlobalSection
+EndGlobal

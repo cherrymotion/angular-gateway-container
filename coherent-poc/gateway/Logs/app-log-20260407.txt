@@ -1,0 +1,413 @@
+2026-04-07 10:46:56.376 +02:00 [INF] TclStubService has been added to the service collection.
+2026-04-07 10:46:56.497 +02:00 [INF] Test log: Serilog is configured correctly.
+2026-04-07 10:46:56.833 +02:00 [INF] TclStubService started on 127.0.0.1:4000
+2026-04-07 10:46:56.931 +02:00 [WRN] Overriding address(es) 'https://localhost:5001/'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2026-04-07 10:46:56.963 +02:00 [INF] Now listening on: http://0.0.0.0:5000
+2026-04-07 10:46:56.963 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-07 10:46:56.964 +02:00 [INF] Hosting environment: Production
+2026-04-07 10:46:56.964 +02:00 [INF] Content root path: C:\dev\angular-gateway-container\coherent-poc\gateway
+2026-04-07 10:47:24.957 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2026-04-07 10:47:25.038 +02:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2026-04-07 10:47:25.086 +02:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2026-04-07 10:47:25.099 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 200 null text/html 148.0386ms
+2026-04-07 10:47:25.204 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-04-07 10:47:25.204 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - null null
+2026-04-07 10:47:25.212 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 10.4934ms
+2026-04-07 10:47:25.216 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-04-07 10:47:25.216 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - null null
+2026-04-07 10:47:25.244 +02:00 [INF] Sending file. Request path: '/styles-5INURTSO.css'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\styles-5INURTSO.css'
+2026-04-07 10:47:25.245 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - 200 0 text/css 42.826ms
+2026-04-07 10:47:25.270 +02:00 [INF] Sending file. Request path: '/main-OTUUIPTL.js'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\main-OTUUIPTL.js'
+2026-04-07 10:47:25.272 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - 200 223725 text/javascript 55.9227ms
+2026-04-07 10:47:26.309 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 10:47:26.315 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 10:47:26.400 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 10:47:26.438 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 10:47:26.444 +02:00 [INF] Client disconnected.
+2026-04-07 10:47:26.452 +02:00 [INF] Received command: GET Voltage
+2026-04-07 10:47:26.452 +02:00 [INF] Client disconnected.
+2026-04-07 10:47:26.454 +02:00 [INF] Received command: GET Temperature
+2026-04-07 10:47:26.455 +02:00 [INF] Client disconnected.
+2026-04-07 10:47:26.472 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 10:47:26.551 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 138.9657ms
+2026-04-07 10:47:26.552 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 10:47:26.553 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 243.6914ms
+2026-04-07 10:47:32.396 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 12
+2026-04-07 10:47:32.406 +02:00 [INF] CORS policy execution successful.
+2026-04-07 10:47:32.414 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 10:47:32.455 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(Single, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 10:47:32.500 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-07 10:47:32.577 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 121.9297ms
+2026-04-07 10:47:32.578 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 10:47:32.578 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 400 null application/problem+json; charset=utf-8 181.9228ms
+2026-04-07 13:29:10.371 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2026-04-07 13:29:10.372 +02:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:29:10.419 +02:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:29:10.419 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 200 null text/html 48.1307ms
+2026-04-07 13:29:10.525 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-04-07 13:29:10.527 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 1.1133ms
+2026-04-07 13:29:10.530 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-04-07 13:29:10.531 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - null null
+2026-04-07 13:29:10.534 +02:00 [INF] The file /styles-5INURTSO.css was not modified
+2026-04-07 13:29:10.534 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - 304 null text/css 3.4317ms
+2026-04-07 13:29:10.536 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - null null
+2026-04-07 13:29:10.538 +02:00 [INF] The file /main-OTUUIPTL.js was not modified
+2026-04-07 13:29:10.538 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - 304 null text/javascript 2.5217ms
+2026-04-07 13:29:11.215 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:29:11.215 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:29:11.216 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:29:11.218 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:29:11.219 +02:00 [INF] Client disconnected.
+2026-04-07 13:29:11.220 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:29:11.220 +02:00 [INF] Client disconnected.
+2026-04-07 13:29:11.221 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:29:11.222 +02:00 [INF] Client disconnected.
+2026-04-07 13:29:11.223 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:29:11.223 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 7.3689ms
+2026-04-07 13:29:11.224 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:29:11.224 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 8.8692ms
+2026-04-07 13:30:04.565 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 11
+2026-04-07 13:30:04.566 +02:00 [INF] CORS policy execution successful.
+2026-04-07 13:30:04.566 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:30:04.566 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(Single, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:30:04.568 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-07 13:30:04.568 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 1.8864ms
+2026-04-07 13:30:04.569 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:30:04.569 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 400 null application/problem+json; charset=utf-8 3.7221ms
+2026-04-07 13:30:39.716 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/pluse-energy - null null
+2026-04-07 13:30:39.717 +02:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:30:39.718 +02:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:30:39.718 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/pluse-energy - 200 null text/html 1.2892ms
+2026-04-07 13:30:40.170 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:30:40.170 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:30:40.170 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:30:40.172 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:30:40.172 +02:00 [INF] Client disconnected.
+2026-04-07 13:30:40.173 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:30:40.173 +02:00 [INF] Client disconnected.
+2026-04-07 13:30:40.174 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:30:40.174 +02:00 [INF] Client disconnected.
+2026-04-07 13:30:40.174 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:30:40.175 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 4.6848ms
+2026-04-07 13:30:40.175 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:30:40.175 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 5.2903ms
+2026-04-07 13:33:47.379 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 10
+2026-04-07 13:33:47.379 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:33:47.379 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(Single, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:33:47.380 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-07 13:33:47.380 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 0.9979ms
+2026-04-07 13:33:47.380 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:33:47.380 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 400 null application/problem+json; charset=utf-8 1.686ms
+2026-04-07 13:34:30.844 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 10
+2026-04-07 13:34:30.844 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:34:30.844 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(Single, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:34:30.845 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-07 13:34:30.845 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 1.0823ms
+2026-04-07 13:34:30.846 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:34:30.846 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 400 null application/problem+json; charset=utf-8 1.8861ms
+2026-04-07 13:34:41.708 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 12
+2026-04-07 13:34:41.709 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:34:41.709 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(Single, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:34:41.710 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-07 13:34:41.710 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 1.3971ms
+2026-04-07 13:34:41.711 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:34:41.711 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 400 null application/problem+json; charset=utf-8 2.2986ms
+2026-04-07 13:36:37.238 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 12
+2026-04-07 13:36:37.238 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:36:37.239 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(Single, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:36:37.239 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-07 13:36:37.240 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 0.8675ms
+2026-04-07 13:36:37.240 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:36:37.240 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 400 null application/problem+json; charset=utf-8 1.4011ms
+2026-04-07 13:36:52.268 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 13
+2026-04-07 13:36:52.268 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:36:52.268 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(Single, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:36:52.269 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-07 13:36:52.269 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 0.8414ms
+2026-04-07 13:36:52.269 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:36:52.269 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 400 null application/problem+json; charset=utf-8 1.4211ms
+2026-04-07 13:37:35.585 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 3
+2026-04-07 13:37:35.585 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:37:35.585 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(Single, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:37:35.596 +02:00 [INF] Received command: SET PulseEnergy 1,2
+2026-04-07 13:37:35.596 +02:00 [INF] Client disconnected.
+2026-04-07 13:37:35.597 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:37:35.600 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 14.8636ms
+2026-04-07 13:37:35.600 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:37:35.600 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 200 null application/json; charset=utf-8 15.4002ms
+2026-04-07 13:43:34.126 +02:00 [INF] TclStubService has been added to the service collection.
+2026-04-07 13:43:34.176 +02:00 [INF] Test log: Serilog is configured correctly.
+2026-04-07 13:43:34.341 +02:00 [INF] TclStubService started on 127.0.0.1:4000
+2026-04-07 13:43:34.394 +02:00 [WRN] Overriding address(es) 'https://localhost:5001/'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2026-04-07 13:43:34.415 +02:00 [INF] Now listening on: http://0.0.0.0:5000
+2026-04-07 13:43:34.416 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-07 13:43:34.416 +02:00 [INF] Hosting environment: Production
+2026-04-07 13:43:34.416 +02:00 [INF] Content root path: C:\dev\angular-gateway-container\coherent-poc\gateway
+2026-04-07 13:44:02.360 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2026-04-07 13:44:02.386 +02:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:44:02.403 +02:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:44:02.407 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 200 null text/html 49.1614ms
+2026-04-07 13:44:02.489 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-04-07 13:44:02.494 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 5.6561ms
+2026-04-07 13:44:02.495 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-04-07 13:44:03.019 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:44:03.023 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:03.065 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:44:03.084 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:44:03.087 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:03.091 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:44:03.091 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:03.093 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:44:03.093 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:03.104 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:44:03.137 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 67.1314ms
+2026-04-07 13:44:03.137 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:03.137 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 117.8703ms
+2026-04-07 13:44:05.597 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 11
+2026-04-07 13:44:05.602 +02:00 [INF] CORS policy execution successful.
+2026-04-07 13:44:05.603 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:44:05.620 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(CoherentGateway.Gateway.Controllers.SetValueRequest, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:44:05.663 +02:00 [INF] Received command: SET PulseEnergy 2
+2026-04-07 13:44:05.663 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:05.664 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:44:05.667 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 46.4769ms
+2026-04-07 13:44:05.667 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:44:05.668 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 200 null application/json; charset=utf-8 70.1652ms
+2026-04-07 13:44:05.674 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:44:05.675 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:05.675 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:44:05.677 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:44:05.677 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:05.678 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:44:05.679 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:05.680 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:44:05.680 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:05.680 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:44:05.680 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 4.9934ms
+2026-04-07 13:44:05.681 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:05.681 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 6.2681ms
+2026-04-07 13:44:13.321 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/voltage - application/json 11
+2026-04-07 13:44:13.321 +02:00 [INF] CORS policy execution successful.
+2026-04-07 13:44:13.322 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetVoltage (CoherentGateway)'
+2026-04-07 13:44:13.329 +02:00 [INF] Route matched with {action = "SetVoltage", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetVoltage(CoherentGateway.Gateway.Controllers.SetValueRequest, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:44:13.332 +02:00 [INF] Received command: SET Voltage 3
+2026-04-07 13:44:13.332 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:13.333 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:44:13.333 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetVoltage (CoherentGateway) in 3.8692ms
+2026-04-07 13:44:13.333 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetVoltage (CoherentGateway)'
+2026-04-07 13:44:13.334 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/voltage - 200 null application/json; charset=utf-8 12.4683ms
+2026-04-07 13:44:13.356 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:44:13.356 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:13.356 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:44:13.357 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:44:13.357 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:13.358 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:44:13.358 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:13.359 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:44:13.359 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:13.359 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:44:13.360 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 3.7264ms
+2026-04-07 13:44:13.360 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:13.360 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 4.3769ms
+2026-04-07 13:44:26.498 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/voltage - application/json 11
+2026-04-07 13:44:26.498 +02:00 [INF] CORS policy execution successful.
+2026-04-07 13:44:26.498 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetVoltage (CoherentGateway)'
+2026-04-07 13:44:26.498 +02:00 [INF] Route matched with {action = "SetVoltage", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetVoltage(CoherentGateway.Gateway.Controllers.SetValueRequest, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:44:26.500 +02:00 [INF] Received command: SET Voltage 6
+2026-04-07 13:44:26.500 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:26.500 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:44:26.501 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetVoltage (CoherentGateway) in 2.4844ms
+2026-04-07 13:44:26.501 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetVoltage (CoherentGateway)'
+2026-04-07 13:44:26.501 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/voltage - 200 null application/json; charset=utf-8 3.2342ms
+2026-04-07 13:44:26.506 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:44:26.506 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:26.507 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:44:26.508 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:44:26.508 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:26.509 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:44:26.510 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:26.511 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:44:26.511 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:26.511 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:44:26.512 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 4.8548ms
+2026-04-07 13:44:26.512 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:26.512 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 6.1868ms
+2026-04-07 13:44:37.420 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2026-04-07 13:44:37.420 +02:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:44:37.422 +02:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:44:37.422 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 200 null text/html 2.091ms
+2026-04-07 13:44:37.492 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-04-07 13:44:37.493 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 1.0037ms
+2026-04-07 13:44:37.493 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-04-07 13:44:38.027 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:44:38.028 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:38.028 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:44:38.029 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:44:38.030 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:38.031 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:44:38.031 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:38.032 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:44:38.032 +02:00 [INF] Client disconnected.
+2026-04-07 13:44:38.033 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:44:38.033 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 4.8182ms
+2026-04-07 13:44:38.033 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:44:38.033 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 5.9449ms
+2026-04-07 13:45:26.252 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 11
+2026-04-07 13:45:26.252 +02:00 [INF] CORS policy execution successful.
+2026-04-07 13:45:26.252 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:45:26.252 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(CoherentGateway.Gateway.Controllers.SetValueRequest, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:45:26.253 +02:00 [INF] Received command: SET PulseEnergy 5
+2026-04-07 13:45:26.254 +02:00 [INF] Client disconnected.
+2026-04-07 13:45:26.254 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:45:26.254 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 2.1064ms
+2026-04-07 13:45:26.254 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:45:26.254 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 200 null application/json; charset=utf-8 2.8321ms
+2026-04-07 13:45:26.260 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:45:26.261 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:45:26.261 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:45:26.262 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:45:26.263 +02:00 [INF] Client disconnected.
+2026-04-07 13:45:26.264 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:45:26.264 +02:00 [INF] Client disconnected.
+2026-04-07 13:45:26.266 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:45:26.266 +02:00 [INF] Client disconnected.
+2026-04-07 13:45:26.266 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:45:26.267 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 5.7107ms
+2026-04-07 13:45:26.267 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:45:26.267 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 6.6561ms
+2026-04-07 13:45:41.970 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - application/json 11
+2026-04-07 13:45:41.970 +02:00 [INF] CORS policy execution successful.
+2026-04-07 13:45:41.971 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:45:41.971 +02:00 [INF] Route matched with {action = "SetPulseEnergy", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SetPulseEnergy(CoherentGateway.Gateway.Controllers.SetValueRequest, System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:45:41.972 +02:00 [INF] Received command: SET PulseEnergy 5
+2026-04-07 13:45:41.972 +02:00 [INF] Client disconnected.
+2026-04-07 13:45:41.972 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:45:41.973 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway) in 1.9415ms
+2026-04-07 13:45:41.973 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.SetPulseEnergy (CoherentGateway)'
+2026-04-07 13:45:41.973 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/laser/pulse-energy - 200 null application/json; charset=utf-8 2.6762ms
+2026-04-07 13:45:41.978 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:45:41.978 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:45:41.979 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:45:41.980 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:45:41.980 +02:00 [INF] Client disconnected.
+2026-04-07 13:45:41.981 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:45:41.981 +02:00 [INF] Client disconnected.
+2026-04-07 13:45:41.982 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:45:41.982 +02:00 [INF] Client disconnected.
+2026-04-07 13:45:41.983 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:45:41.983 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 4.1865ms
+2026-04-07 13:45:41.983 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:45:41.983 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 4.6524ms
+2026-04-07 13:49:48.054 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2026-04-07 13:49:48.055 +02:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:49:48.055 +02:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:49:48.056 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 200 null text/html 1.181ms
+2026-04-07 13:49:48.104 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - null null
+2026-04-07 13:49:48.111 +02:00 [INF] The file /styles-5INURTSO.css was not modified
+2026-04-07 13:49:48.112 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - 304 null text/css 7.772ms
+2026-04-07 13:49:48.113 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - null null
+2026-04-07 13:49:48.114 +02:00 [INF] The file /main-OTUUIPTL.js was not modified
+2026-04-07 13:49:48.115 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - 304 null text/javascript 1.2877ms
+2026-04-07 13:49:48.116 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-04-07 13:49:48.116 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 0.5315ms
+2026-04-07 13:49:48.116 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-04-07 13:49:48.640 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:49:48.640 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:49:48.640 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:49:48.642 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:49:48.643 +02:00 [INF] Client disconnected.
+2026-04-07 13:49:48.644 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:49:48.645 +02:00 [INF] Client disconnected.
+2026-04-07 13:49:48.647 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:49:48.647 +02:00 [INF] Client disconnected.
+2026-04-07 13:49:48.648 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:49:48.648 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 8.0988ms
+2026-04-07 13:49:48.649 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:49:48.649 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 8.7221ms
+2026-04-07 13:50:25.015 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2026-04-07 13:50:25.016 +02:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:50:25.018 +02:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:50:25.018 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 200 null text/html 2.7134ms
+2026-04-07 13:50:25.090 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-04-07 13:50:25.091 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 0.7264ms
+2026-04-07 13:50:25.091 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-04-07 13:50:25.115 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - null null
+2026-04-07 13:50:25.119 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - null null
+2026-04-07 13:50:25.120 +02:00 [INF] Sending file. Request path: '/styles-5INURTSO.css'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\styles-5INURTSO.css'
+2026-04-07 13:50:25.121 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - 200 0 text/css 5.9827ms
+2026-04-07 13:50:25.373 +02:00 [INF] Sending file. Request path: '/main-OTUUIPTL.js'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\main-OTUUIPTL.js'
+2026-04-07 13:50:25.373 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - 200 223725 text/javascript 254.0957ms
+2026-04-07 13:50:25.698 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:50:25.698 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:50:25.699 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:50:25.700 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:50:25.700 +02:00 [INF] Client disconnected.
+2026-04-07 13:50:25.701 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:50:25.701 +02:00 [INF] Client disconnected.
+2026-04-07 13:50:25.702 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:50:25.702 +02:00 [INF] Client disconnected.
+2026-04-07 13:50:25.703 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:50:25.703 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 4.039ms
+2026-04-07 13:50:25.703 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:50:25.703 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 4.645ms
+2026-04-07 13:50:25.852 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/favicon.ico - null null
+2026-04-07 13:50:25.870 +02:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\favicon.ico'
+2026-04-07 13:50:25.870 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/favicon.ico - 200 15086 image/x-icon 18.259ms
+2026-04-07 13:52:16.227 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2026-04-07 13:52:16.227 +02:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:52:16.228 +02:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:52:16.228 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 200 null text/html 0.8377ms
+2026-04-07 13:52:16.317 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-04-07 13:52:16.320 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 2.6786ms
+2026-04-07 13:52:16.320 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-04-07 13:52:16.340 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - null null
+2026-04-07 13:52:16.343 +02:00 [INF] Sending file. Request path: '/styles-5INURTSO.css'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\styles-5INURTSO.css'
+2026-04-07 13:52:16.343 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - null null
+2026-04-07 13:52:16.343 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - 200 0 text/css 2.6537ms
+2026-04-07 13:52:16.347 +02:00 [INF] Sending file. Request path: '/main-OTUUIPTL.js'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\main-OTUUIPTL.js'
+2026-04-07 13:52:16.347 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - 200 223725 text/javascript 3.9455ms
+2026-04-07 13:52:16.991 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:52:16.991 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:52:16.992 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:52:16.993 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:52:16.993 +02:00 [INF] Client disconnected.
+2026-04-07 13:52:16.994 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:52:16.995 +02:00 [INF] Client disconnected.
+2026-04-07 13:52:16.996 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:52:16.996 +02:00 [INF] Client disconnected.
+2026-04-07 13:52:16.996 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:52:16.996 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 4.7851ms
+2026-04-07 13:52:16.997 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:52:16.997 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 5.5106ms
+2026-04-07 13:52:17.194 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/favicon.ico - null null
+2026-04-07 13:52:17.197 +02:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\favicon.ico'
+2026-04-07 13:52:17.197 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/favicon.ico - 200 15086 image/x-icon 3.0759ms
+2026-04-07 13:52:26.026 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2026-04-07 13:52:26.026 +02:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:52:26.027 +02:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2026-04-07 13:52:26.027 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 200 null text/html 1.2081ms
+2026-04-07 13:52:26.068 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-04-07 13:52:26.068 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 0.6321ms
+2026-04-07 13:52:26.068 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-04-07 13:52:26.075 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - null null
+2026-04-07 13:52:26.076 +02:00 [INF] Sending file. Request path: '/styles-5INURTSO.css'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\styles-5INURTSO.css'
+2026-04-07 13:52:26.076 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/styles-5INURTSO.css - 200 0 text/css 1.3259ms
+2026-04-07 13:52:26.077 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - null null
+2026-04-07 13:52:26.079 +02:00 [INF] Sending file. Request path: '/main-OTUUIPTL.js'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\main-OTUUIPTL.js'
+2026-04-07 13:52:26.079 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/main-OTUUIPTL.js - 200 223725 text/javascript 1.979ms
+2026-04-07 13:52:26.579 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/laser/values - null null
+2026-04-07 13:52:26.579 +02:00 [INF] Executing endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:52:26.579 +02:00 [INF] Route matched with {action = "GetValues", controller = "Laser"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetValues(System.Threading.CancellationToken) on controller CoherentGateway.Gateway.Controllers.LaserController (CoherentGateway).
+2026-04-07 13:52:26.581 +02:00 [INF] Received command: GET PulseEnergy
+2026-04-07 13:52:26.582 +02:00 [INF] Client disconnected.
+2026-04-07 13:52:26.582 +02:00 [INF] Received command: GET Voltage
+2026-04-07 13:52:26.583 +02:00 [INF] Client disconnected.
+2026-04-07 13:52:26.584 +02:00 [INF] Received command: GET Temperature
+2026-04-07 13:52:26.584 +02:00 [INF] Client disconnected.
+2026-04-07 13:52:26.584 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Single, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-07 13:52:26.584 +02:00 [INF] Executed action CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway) in 4.6767ms
+2026-04-07 13:52:26.584 +02:00 [INF] Executed endpoint 'CoherentGateway.Gateway.Controllers.LaserController.GetValues (CoherentGateway)'
+2026-04-07 13:52:26.584 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/laser/values - 200 null application/json; charset=utf-8 5.2074ms
+2026-04-07 13:52:26.747 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/favicon.ico - null null
+2026-04-07 13:52:26.748 +02:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\dev\angular-gateway-container\coherent-poc\gateway\wwwroot\browser\favicon.ico'
+2026-04-07 13:52:26.748 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/favicon.ico - 200 15086 image/x-icon 1.0153ms
